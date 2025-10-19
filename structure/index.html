@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>Document</title>
+</head>
+<body>
+  <div class="quote">Your Future is Created by what you do today not TOMORROW</div>
+  <div class="title"><h3>TODO-LIST</h3></div>
+  <div class="searchUnit">
+   <input type="text" placeholder="Search Task ...">
+  </div>
+  <!-- <div class="listHistory"> -->
+    <ul class="ulList">
+      <li class="list high">
+        <span>  <button class="btn edit">+</button>  <input type="checkbox" class="tick"> Task </span>
+        <span><button class="btn delete">x</button></span>
+      </li>
+      <li class="list medium">
+        <span>  <button class="btn edit">+</button>  <input type="checkbox" class="tick"> Task </span>
+        <span><button class="btn delete">x</button></span>
+      </li>
+      <li class="list low">
+        <span>  <button class="btn edit">+</button>  <input type="checkbox" class="tick"> Task </span>
+        <span><button class="btn delete">x</button></span>
+      </li>
+    </ul>
+  <!-- </div> -->
+   <div>
+    <form>
+      <label for="">Enter Task.</label>
+      <input type="text" placeholder="Enter Task ..." id="">
+      <select name="" id="">
+        <option value=""disabled>Select Priority</option>
+          <option value="High">High</option>
+          <option value="Medium">Medium</option>
+          <option value="Low">Low</option>
+      </select>
+    </form>
+   </div>
+   <div class="total">
+    <h4>Task Added : 2</h4>
+    <h4>Task Deleted : 0</h4>
+   </div>
+
+
+
+   <div class="display">
+    <div class="modalWindow">
+    <div class="editModal">
+      <label for="">Edit Task..</label>
+      <span>
+        <input type="text" placeholder="Edit Task...">
+        <button class="edit">Edit</button>
+      </span>
+       <select name="" id="">
+          <option value="" disabled>Select Priority</option>
+          <option value="High">High</option>
+          <option value="Medium">Medium</option>
+          <option value="Low">Low</option>
+      </select>
+      <p>Capitalize if needeed</p>
+    </div>
+   </div>
+   </div>
+</body>
+</html>
